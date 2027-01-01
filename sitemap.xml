@@ -9,7 +9,5 @@
   <url><loc>https://www.astrolifegps.com/blog/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 
   <!-- Legal -->
-  <url><loc>https://www.astrolifegps.com/privacy-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.astrolifegps.com/terms-of-service/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.astrolifegps.com/cookie-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
