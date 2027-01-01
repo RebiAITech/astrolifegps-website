@@ -11,5 +11,9 @@
   <!-- Legal -->
   <url><loc>https://www.astrolifegps.com/privacy-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.astrolifegps.com/terms-of-service/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.astrolifegps.com/refund-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.astrolifegps.com/cookie-policy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.astrolifegps.com/delete-account/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.astrolifegps.com/birth-details/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.astrolifegps.com/grievance-officer/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
